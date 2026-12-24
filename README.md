@@ -15,7 +15,7 @@
 ## 関連プロジェクト
 本研究で培った「画像からの特徴ベクトル抽出・類似度マッチング」の技術知見は、のちにブラウザ上で動作するAI地図アプリ **「hapmap」** の開発へと発展しました。
 
-- **hapmap（AI地図アプリ）**: https://izuhosuginaka.github.io/hapmap
+- **hapmap（AI地図アプリ）**: https://izuhosuginaka.github.io/hapmap/
 - **GitHub (hapmap)**: https://github.com/izuhosuginaka/hapmap
 
 ## Author
